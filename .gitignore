@@ -1,3 +1,6 @@
-
 .venv/
 output/
+**/output/
+plantuml.jar
+__pycache__/
+*.pyc
