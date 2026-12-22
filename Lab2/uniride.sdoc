@@ -6,7 +6,7 @@ TITLE: Problem Statement
 
 [REQUIREMENT]
 UID: UR-PS-001
-STATEMENT: Students and staff use university buses for daily transportation. Seats are registered manually on paper, and fees are paid at the accounts counter. Passengers cannot know the bus location or seat availability. Parents cannot confirm whether their children have boarded. Staff spend several days registering seats, while overcrowding and fee disputes create additional problems. The university also lacks reliable information about passenger demand on different routes.
+STATEMENT: Students and staff travel to campus using approximately 25 university buses on Peshawar routes. Seats are registered on paper, and fees are paid at the accounts counter. Passengers cannot know where a bus is or whether it is full. Some routes are overcrowded while others are nearly empty. Staff spend three working days registering seats, and fee disputes create additional problems. Parents cannot confirm whether their children have boarded. The university also lacks reliable information about passenger demand on different routes, making transport management difficult.
 
 [[/SECTION]]
 
