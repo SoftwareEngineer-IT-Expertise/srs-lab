@@ -1,0 +1,186 @@
+[DOCUMENT]
+TITLE: UniRide - Stakeholder Analysis
+
+[GRAMMAR]
+ELEMENTS:
+- TAG: SECTION
+  PROPERTIES:
+    IS_COMPOSITE: True
+    PREFIX: None
+    VIEW_STYLE: Narrative
+  FIELDS:
+  - TITLE: TITLE
+    TYPE: String
+    REQUIRED: True
+- TAG: STAKEHOLDER
+  FIELDS:
+  - TITLE: UID
+    TYPE: String
+    REQUIRED: True
+  - TITLE: TITLE
+    TYPE: String
+    REQUIRED: True
+  - TITLE: CATEGORY
+    TYPE: String
+    REQUIRED: True
+  - TITLE: INTEREST
+    TYPE: String
+    REQUIRED: True
+  - TITLE: INFLUENCE
+    TYPE: String
+    REQUIRED: True
+  - TITLE: CONCERNS
+    TYPE: String
+    REQUIRED: True
+  - TITLE: STRATEGY
+    TYPE: String
+    REQUIRED: True
+- TAG: GRID
+  FIELDS:
+  - TITLE: UID
+    TYPE: String
+    REQUIRED: True
+  - TITLE: TITLE
+    TYPE: String
+    REQUIRED: True
+  - TITLE: STATEMENT
+    TYPE: String
+    REQUIRED: True
+
+[[SECTION]]
+TITLE: Stakeholder Register
+
+[STAKEHOLDER]
+UID: STK-01
+TITLE: Student commuters
+CATEGORY: User
+INTEREST: High
+INFLUENCE: High
+CONCERNS: They want reliable transport, available seats and affordable fees.
+STRATEGY: Manage closely: collect feedback and review their requirements.
+
+[STAKEHOLDER]
+UID: STK-02
+TITLE: University staff commuters
+CATEGORY: User
+INTEREST: High
+INFLUENCE: Medium
+CONCERNS: They want punctual buses and comfortable daily travel.
+STRATEGY: Keep informed: share transport updates and collect feedback.
+
+[STAKEHOLDER]
+UID: STK-03
+TITLE: Transport in-charge
+CATEGORY: Operator
+INTEREST: High
+INFLUENCE: High
+CONCERNS: They want fewer complaints and better control of transport operations.
+STRATEGY: Manage closely: conduct interviews and review requirements.
+
+[STAKEHOLDER]
+UID: STK-04
+TITLE: Accounts officer
+CATEGORY: Operator
+INTEREST: High
+INFLUENCE: High
+CONCERNS: They want accurate fee records and fewer payment disputes.
+STRATEGY: Manage closely: review fee-related requirements regularly.
+
+[STAKEHOLDER]
+UID: STK-05
+TITLE: Bus drivers
+CATEGORY: User
+INTEREST: High
+INFLUENCE: Medium
+CONCERNS: They want clear passenger information and manageable daily duties.
+STRATEGY: Keep informed: collect feedback about their daily work.
+
+[STAKEHOLDER]
+UID: STK-06
+TITLE: Gate security staff
+CATEGORY: User
+INTEREST: Medium
+INFLUENCE: Medium
+CONCERNS: They want correct passenger information and smooth gate operations.
+STRATEGY: Keep informed: discuss passenger verification needs.
+
+[STAKEHOLDER]
+UID: STK-07
+TITLE: Parents and guardians
+CATEGORY: Affected
+INTEREST: High
+INFLUENCE: Low
+CONCERNS: They want to know whether their children have boarded the bus safely.
+STRATEGY: Keep informed: collect feedback about transport communication.
+
+[STAKEHOLDER]
+UID: STK-08
+TITLE: University IT department
+CATEGORY: Operator
+INTEREST: High
+INFLUENCE: High
+CONCERNS: They want a secure, reliable and maintainable system.
+STRATEGY: Manage closely: involve them in technical reviews.
+
+[STAKEHOLDER]
+UID: STK-09
+TITLE: Vice Chancellor office
+CATEGORY: Sponsor
+INTEREST: Low
+INFLUENCE: High
+CONCERNS: They want better university transport services and responsible use of funds.
+STRATEGY: Keep satisfied: provide progress and performance reports.
+
+[STAKEHOLDER]
+UID: STK-10
+TITLE: Traffic authority
+CATEGORY: Regulator
+INTEREST: Low
+INFLUENCE: High
+CONCERNS: They want university transport to follow traffic rules and regulations.
+STRATEGY: Keep satisfied: ensure regulatory requirements are considered.
+
+[STAKEHOLDER]
+UID: STK-11
+TITLE: University procurement officer
+CATEGORY: Operator
+INTEREST: Low
+INFLUENCE: Low
+CONCERNS: They want fair purchasing processes and proper supplier documentation.
+STRATEGY: Monitor: involve them when purchasing decisions are needed.
+
+[STAKEHOLDER]
+UID: STK-12
+TITLE: University accessibility coordinator
+CATEGORY: Affected
+INTEREST: High
+INFLUENCE: Low
+CONCERNS: They want students with mobility needs to have fair access to transport.
+STRATEGY: Keep informed: collect accessibility concerns and feedback.
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: Power and Interest Grid
+
+[GRID]
+UID: GRID-01
+TITLE: Manage Closely
+STATEMENT: High Power and High Interest: STK-01 Student commuters (their representatives influence transport decisions); STK-03 Transport in-charge (controls transport operations); STK-04 Accounts officer (controls fee records); STK-08 University IT department (controls technical implementation).
+
+[GRID]
+UID: GRID-02
+TITLE: Keep Satisfied
+STATEMENT: High Power and Low Interest: STK-09 Vice Chancellor office (has high decision-making authority but low daily interest); STK-10 Traffic authority (has regulatory influence but limited daily interest).
+
+[GRID]
+UID: GRID-03
+TITLE: Keep Informed
+STATEMENT: Lower Power and Higher Interest: STK-02 University staff commuters (depend on reliable transport); STK-05 Bus drivers (are directly affected by daily transport operations); STK-06 Gate security staff (need correct passenger information); STK-07 Parents and guardians (care about student safety); STK-12 University accessibility coordinator (cares about fair transport access).
+
+[GRID]
+UID: GRID-04
+TITLE: Monitor
+STATEMENT: Lower Power and Lower Interest: STK-11 University procurement officer (has limited involvement in daily transport operations).
+
+[[/SECTION]]
