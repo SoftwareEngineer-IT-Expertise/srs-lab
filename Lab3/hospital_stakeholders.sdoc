@@ -140,6 +140,15 @@ INFLUENCE: Low
 CONCERNS: They want clear purchasing requirements and timely payment for supplied equipment.
 STRATEGY: Monitor: involve them when supplier coordination is required.
 
+[STAKEHOLDER]
+UID: HST-11
+TITLE: Housekeeping and cleaning staff
+CATEGORY: Affected
+INTEREST: High
+INFLUENCE: Low
+CONCERNS: They want clear cleaning responsibilities, proper hygiene standards and safe working conditions.
+STRATEGY: Keep informed: collect feedback about hospital hygiene and cleaning responsibilities.
+
 [[/SECTION]]
 
 [[SECTION]]
@@ -148,21 +157,21 @@ TITLE: Power and Interest Grid
 [GRID]
 UID: HGRID-01
 TITLE: Manage Closely
-STATEMENT: High Power and High Interest: HST-01 Hospital administrator (controls hospital operations); HST-02 Doctors (have major clinical decision-making influence).
+STATEMENT: High Power and High Interest: HST-01 Hospital administrator; HST-02 Doctors.
 
 [GRID]
 UID: HGRID-02
 TITLE: Keep Satisfied
-STATEMENT: High Power and Low Interest: HST-09 Hospital owner or management (has high decision-making authority but limited daily involvement).
+STATEMENT: High Power and Low Interest: HST-09 Hospital owner or management.
 
 [GRID]
 UID: HGRID-03
 TITLE: Keep Informed
-STATEMENT: Lower Power and Higher Interest: HST-03 Receptionists (depend on efficient registration); HST-04 Patients (are directly affected by hospital services); HST-05 Billing staff (handle daily billing); HST-06 Nurses (provide daily patient care); HST-07 Laboratory technicians (manage laboratory work); HST-08 Pharmacists (manage medicines and prescriptions).
+STATEMENT: Lower Power and Higher Interest: HST-03 Receptionists; HST-04 Patients; HST-05 Billing staff; HST-06 Nurses; HST-07 Laboratory technicians; HST-08 Pharmacists; HST-11 Housekeeping and cleaning staff.
 
 [GRID]
 UID: HGRID-04
 TITLE: Monitor
-STATEMENT: Lower Power and Lower Interest: HST-10 Medical equipment suppliers (have limited involvement in daily hospital operations).
+STATEMENT: Lower Power and Lower Interest: HST-10 Medical equipment suppliers.
 
 [[/SECTION]]
