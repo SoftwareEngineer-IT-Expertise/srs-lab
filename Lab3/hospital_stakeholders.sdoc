@@ -1,0 +1,168 @@
+[DOCUMENT]
+TITLE: Hospital Management System - Stakeholder Analysis
+
+[GRAMMAR]
+ELEMENTS:
+- TAG: SECTION
+  PROPERTIES:
+    IS_COMPOSITE: True
+    PREFIX: None
+    VIEW_STYLE: Narrative
+  FIELDS:
+  - TITLE: TITLE
+    TYPE: String
+    REQUIRED: True
+- TAG: STAKEHOLDER
+  FIELDS:
+  - TITLE: UID
+    TYPE: String
+    REQUIRED: True
+  - TITLE: TITLE
+    TYPE: String
+    REQUIRED: True
+  - TITLE: CATEGORY
+    TYPE: String
+    REQUIRED: True
+  - TITLE: INTEREST
+    TYPE: String
+    REQUIRED: True
+  - TITLE: INFLUENCE
+    TYPE: String
+    REQUIRED: True
+  - TITLE: CONCERNS
+    TYPE: String
+    REQUIRED: True
+  - TITLE: STRATEGY
+    TYPE: String
+    REQUIRED: True
+- TAG: GRID
+  FIELDS:
+  - TITLE: UID
+    TYPE: String
+    REQUIRED: True
+  - TITLE: TITLE
+    TYPE: String
+    REQUIRED: True
+  - TITLE: STATEMENT
+    TYPE: String
+    REQUIRED: True
+
+[[SECTION]]
+TITLE: Stakeholder Register
+
+[STAKEHOLDER]
+UID: HST-01
+TITLE: Hospital administrator
+CATEGORY: Operator
+INTEREST: High
+INFLUENCE: High
+CONCERNS: They want smooth hospital operations, proper staff management and quality patient services.
+STRATEGY: Manage closely: discuss operational requirements and review system progress.
+
+[STAKEHOLDER]
+UID: HST-02
+TITLE: Doctors
+CATEGORY: User
+INTEREST: High
+INFLUENCE: High
+CONCERNS: They want accurate patient information and easy access to medical records.
+STRATEGY: Manage closely: conduct interviews and review clinical requirements.
+
+[STAKEHOLDER]
+UID: HST-03
+TITLE: Receptionists
+CATEGORY: User
+INTEREST: High
+INFLUENCE: Medium
+CONCERNS: They want quick patient registration and fewer scheduling problems.
+STRATEGY: Keep informed: collect feedback about registration and appointment processes.
+
+[STAKEHOLDER]
+UID: HST-04
+TITLE: Patients
+CATEGORY: Affected
+INTEREST: High
+INFLUENCE: Low
+CONCERNS: They want timely treatment, privacy and clear information about their appointments and bills.
+STRATEGY: Keep informed: collect feedback about patient services.
+
+[STAKEHOLDER]
+UID: HST-05
+TITLE: Billing staff
+CATEGORY: User
+INTEREST: High
+INFLUENCE: Medium
+CONCERNS: They want accurate bills, transparent payments and fewer billing errors.
+STRATEGY: Keep informed: review billing requirements and collect feedback.
+
+[STAKEHOLDER]
+UID: HST-06
+TITLE: Nurses
+CATEGORY: User
+INTEREST: High
+INFLUENCE: Medium
+CONCERNS: They want accurate patient care information and clear communication with doctors.
+STRATEGY: Keep informed: discuss nursing workflows and collect feedback.
+
+[STAKEHOLDER]
+UID: HST-07
+TITLE: Laboratory technicians
+CATEGORY: User
+INTEREST: Medium
+INFLUENCE: Medium
+CONCERNS: They want correct test requests and reliable recording of laboratory results.
+STRATEGY: Keep informed: discuss laboratory reporting requirements.
+
+[STAKEHOLDER]
+UID: HST-08
+TITLE: Pharmacists
+CATEGORY: User
+INTEREST: Medium
+INFLUENCE: Medium
+CONCERNS: They want accurate prescriptions and proper medicine stock records.
+STRATEGY: Keep informed: collect feedback about pharmacy operations.
+
+[STAKEHOLDER]
+UID: HST-09
+TITLE: Hospital owner or management
+CATEGORY: Sponsor
+INTEREST: Low
+INFLUENCE: High
+CONCERNS: They want responsible spending, hospital growth and better service quality.
+STRATEGY: Keep satisfied: provide progress and performance reports.
+
+[STAKEHOLDER]
+UID: HST-10
+TITLE: Medical equipment suppliers
+CATEGORY: Supplier
+INTEREST: Low
+INFLUENCE: Low
+CONCERNS: They want clear purchasing requirements and timely payment for supplied equipment.
+STRATEGY: Monitor: involve them when supplier coordination is required.
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: Power and Interest Grid
+
+[GRID]
+UID: HGRID-01
+TITLE: Manage Closely
+STATEMENT: High Power and High Interest: HST-01 Hospital administrator (controls hospital operations); HST-02 Doctors (have major clinical decision-making influence).
+
+[GRID]
+UID: HGRID-02
+TITLE: Keep Satisfied
+STATEMENT: High Power and Low Interest: HST-09 Hospital owner or management (has high decision-making authority but limited daily involvement).
+
+[GRID]
+UID: HGRID-03
+TITLE: Keep Informed
+STATEMENT: Lower Power and Higher Interest: HST-03 Receptionists (depend on efficient registration); HST-04 Patients (are directly affected by hospital services); HST-05 Billing staff (handle daily billing); HST-06 Nurses (provide daily patient care); HST-07 Laboratory technicians (manage laboratory work); HST-08 Pharmacists (manage medicines and prescriptions).
+
+[GRID]
+UID: HGRID-04
+TITLE: Monitor
+STATEMENT: Lower Power and Lower Interest: HST-10 Medical equipment suppliers (have limited involvement in daily hospital operations).
+
+[[/SECTION]]
